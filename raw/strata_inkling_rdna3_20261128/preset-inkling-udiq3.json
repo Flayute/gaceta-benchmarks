@@ -1,0 +1,63 @@
+{
+  "exe": "component:strata-inkling",
+  "args": [
+    "--native",
+    "/home/flayute/Descargas/inkling-ik2-ae9327/Inkling-2-Mini-UD-IQ3_XXS.gguf",
+    "--max-context",
+    "100000",
+    "--vision",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-Vision-v2.strata",
+    "--vision-reader",
+    "cpu",
+    "--kv",
+    "fp8",
+    "--vram-experts-gb",
+    "11.00",
+    "--ram-experts-gb",
+    "0.66"
+  ],
+  "cwd": "/home/flayute/.local/share/strata/components/control/0.1.70",
+  "tokenizer": "/home/flayute/Strata-data/models/inkling-2-mini/packs/inkling-2-mini-gsq-rco-iq3_s/tokenizer",
+  "model_name": "inkling-2-mini-ud-iq3-xxs",
+  "arch": "inkling2_loop",
+  "log": "/home/flayute/.local/state/strata/launch/gsq-rco-iq3_s-128k-2.engine.log",
+  "lib_dirs": [],
+  "port": 8081,
+  "drafting": "auto",
+  "parallel": 1,
+  "backend": "hip",
+  "gpus_asked": true,
+  "args_written": true,
+  "host": "0.0.0.0",
+  "api_key": "REDACTED",
+  "open_browser": false,
+  "gpu_roles": {
+    "0": "main",
+    "1": "off"
+  },
+  "gpu": 0,
+  "gpu_order": "as_given",
+  "gpu_cards": {
+    "0": "RX 7900 series (gfx1100)",
+    "1": "RX 7900 series (gfx1100)"
+  },
+  "args_derived": [
+    "--native",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-GSQ-RCO-IQ3_S.gguf",
+    "--max-context",
+    "131072",
+    "--vision",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-Vision-v2.strata",
+    "--vision-reader",
+    "cpu",
+    "--vram-experts-gb",
+    "8.84",
+    "--ram-experts-gb",
+    "3.85"
+  ],
+  "drafting_probe": null,
+  "env": {
+    "STRATA_HIP_PROMPT_F16": "1"
+  },
+  "keys": null
+}

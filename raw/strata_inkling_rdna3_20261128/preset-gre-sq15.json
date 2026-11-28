@@ -1,0 +1,71 @@
+{
+  "exe": "component:strata-inkling",
+  "args": [
+    "--native",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-SQ-15.strata",
+    "--max-context",
+    "100000",
+    "--vision",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-Vision-v2.strata",
+    "--vision-reader",
+    "cpu",
+    "--vram-experts-gb",
+    "11.46",
+    "--ram-experts-gb",
+    "0.82",
+    "--kv",
+    "fp8",
+    "--draft",
+    "dflash2",
+    "--draft-beam",
+    "1",
+    "--draft-adapt"
+  ],
+  "cwd": "/home/flayute/.local/share/strata/components/control/0.1.70",
+  "tokenizer": "/home/flayute/Strata-data/models/inkling-2-mini/packs/inkling-2-mini-sq-15/tokenizer",
+  "model_name": "inkling-2-mini-sq-15",
+  "arch": "inkling2_loop",
+  "log": "/home/flayute/.local/state/strata/launch/gre-sq15.engine.log",
+  "lib_dirs": [],
+  "port": 8081,
+  "drafting": "auto",
+  "parallel": 1,
+  "backend": "hip",
+  "gpus_asked": true,
+  "args_written": true,
+  "host": "0.0.0.0",
+  "api_key": "REDACTED",
+  "open_browser": false,
+  "gpu_roles": {
+    "1": "main",
+    "0": "off"
+  },
+  "gpu": 1,
+  "gpu_order": "as_given",
+  "gpu_cards": {
+    "0": "RX 7900 series (gfx1100)",
+    "1": "RX 7900 series (gfx1100)"
+  },
+  "args_derived": [
+    "--native",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-SQ-15.strata",
+    "--max-context",
+    "100000",
+    "--vision",
+    "/home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-Vision-v2.strata",
+    "--vision-reader",
+    "cpu",
+    "--vram-experts-gb",
+    "9.43",
+    "--ram-experts-gb",
+    "2.77",
+    "--draft",
+    "off"
+  ],
+  "env": {
+    "STRATA_HIP_PROMPT_F16": "1",
+    "STRATA_HIP_MOE_I8": "1"
+  },
+  "drafting_probe": null,
+  "keys": null
+}

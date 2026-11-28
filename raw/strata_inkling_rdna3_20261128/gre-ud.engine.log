@@ -1,0 +1,6 @@
+[strata] 2026-11-28 02:35:35 engine started: /home/flayute/.local/share/strata/components/shapes/inkling2/engine/0.1.70-linux-x86_64-hip-rx7900/strata-inkling --serve --native /home/flayute/Descargas/inkling-ik2-ae9327/Inkling-2-Mini-UD-IQ3_XXS.gguf --max-context 100000 --vision /home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-Vision-v2.strata --kv fp8 --vram-experts-gb 11.00 --ram-experts-gb 0.66 --draft dflash2 --draft-beam 1 --draft-adapt
+[ink-hip] SWA KV ring 1536 positions (window 1024, forward_batch span cap 512)
+[ink-hip] DFlash 2: no dflash2.safetensors next to the model: no drafter
+[ink-hip] native lossless GGUF_RAW GPU kernels active for 512/3072 experts (zero S_K transcode)
+[ink-hip] 269 experts (0.88 GiB, transcoded) did not fit --vram-experts-gb / --ram-experts-gb: keeping them in RAM instead of re-reading and re-transcoding them from the file on every token
+[inkling2-vision] picture reader: CPU - pictures are read on the CPU: this card has 16.0 GiB (under 24 GB), so the experts keep all of it (--vision gpu uses the card anyway)
