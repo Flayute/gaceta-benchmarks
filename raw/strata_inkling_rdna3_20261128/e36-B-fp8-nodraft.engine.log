@@ -1,0 +1,4 @@
+[strata] 2026-11-28 09:24:35 engine started: /home/flayute/.local/share/strata/components/shapes/inkling2/engine/0.1.70-linux-x86_64-hip-rx7900/strata-inkling --serve --native /home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-SQ-15.strata --max-context 100000 --vision /home/flayute/Strata-data/models/inkling-2-mini/models/inkling-2-mini/Inkling-2-Mini-Vision-v2.strata --vram-experts-gb 11.46 --ram-experts-gb 0.82 --kv fp8 --draft off --draft-adapt
+[ink-hip] SWA KV ring 1536 positions (window 1024, forward_batch span cap 512)
+[ink-hip] Capped max_prefill_chunk=512 (post-load free=2274 MiB) to avoid batch scratch VRAM spike
+[inkling2-vision] picture reader: CPU - pictures are read on the CPU: this card has 16.0 GiB (under 24 GB), so the experts keep all of it (--vision gpu uses the card anyway)
